@@ -215133,8 +215133,8 @@
         "sectInsmCode": "HYA",
         "sectSstsCode": "A",
         "sectMaxEnrl": 45,
-        "sectEnrl": 33,
-        "sectSeatsAvail": 12,
+        "sectEnrl": 32,
+        "sectSeatsAvail": 13,
         "sectWaitCount": 0,
         "sectWaitCapacity": 20,
         "sectPtrmCode": "S8",
@@ -268273,8 +268273,8 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 45,
-        "sectEnrl": 42,
-        "sectSeatsAvail": 3,
+        "sectEnrl": 41,
+        "sectSeatsAvail": 4,
         "sectWaitCount": 0,
         "sectWaitCapacity": 15,
         "sectPtrmCode": "S8",
@@ -283822,16 +283822,16 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 20,
-        "sectEnrl": 15,
-        "sectSeatsAvail": 5,
+        "sectEnrl": 14,
+        "sectSeatsAvail": 6,
         "sectWaitCount": 0,
         "sectWaitCapacity": 10,
         "sectXlst": [
             {
                 "xlstGrp": "CAU",
                 "xlstMaxEnrl": 25,
-                "xlstEnrl": 24,
-                "xlstSeatsAvail": 1
+                "xlstEnrl": 23,
+                "xlstSeatsAvail": 2
             }
         ],
         "sectPtrmCode": "S8",
@@ -286545,8 +286545,8 @@
             {
                 "xlstGrp": "HV",
                 "xlstMaxEnrl": 30,
-                "xlstEnrl": 32,
-                "xlstSeatsAvail": -2
+                "xlstEnrl": 29,
+                "xlstSeatsAvail": 1
             }
         ],
         "sectPtrmCode": "S8",
@@ -287113,8 +287113,8 @@
             {
                 "xlstGrp": "HV",
                 "xlstMaxEnrl": 30,
-                "xlstEnrl": 32,
-                "xlstSeatsAvail": -2
+                "xlstEnrl": 29,
+                "xlstSeatsAvail": 1
             }
         ],
         "sectPtrmCode": "S8",
@@ -315435,8 +315435,8 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 68,
-        "sectEnrl": 60,
-        "sectSeatsAvail": 8,
+        "sectEnrl": 59,
+        "sectSeatsAvail": 9,
         "sectWaitCount": 0,
         "sectWaitCapacity": 15,
         "sectPtrmCode": "S8",
@@ -316589,8 +316589,8 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 35,
-        "sectEnrl": 26,
-        "sectSeatsAvail": 9,
+        "sectEnrl": 25,
+        "sectSeatsAvail": 10,
         "sectWaitCount": 0,
         "sectWaitCapacity": 10,
         "sectPtrmCode": "S8",
