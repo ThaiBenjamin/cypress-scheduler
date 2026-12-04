@@ -215133,8 +215133,8 @@
         "sectInsmCode": "HYA",
         "sectSstsCode": "A",
         "sectMaxEnrl": 45,
-        "sectEnrl": 27,
-        "sectSeatsAvail": 18,
+        "sectEnrl": 24,
+        "sectSeatsAvail": 21,
         "sectWaitCount": 0,
         "sectWaitCapacity": 20,
         "sectPtrmCode": "S8",
@@ -252420,8 +252420,8 @@
         "sectInsmCode": "02",
         "sectSstsCode": "A",
         "sectMaxEnrl": 27,
-        "sectEnrl": 32,
-        "sectSeatsAvail": -5,
+        "sectEnrl": 31,
+        "sectSeatsAvail": -4,
         "sectWaitCount": 1,
         "sectWaitCapacity": 5,
         "sectPtrmCode": "1",
@@ -325075,16 +325075,16 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 35,
-        "sectEnrl": 23,
-        "sectSeatsAvail": 12,
+        "sectEnrl": 22,
+        "sectSeatsAvail": 13,
         "sectWaitCount": 3,
         "sectWaitCapacity": 5,
         "sectXlst": [
             {
                 "xlstGrp": "JF",
                 "xlstMaxEnrl": 35,
-                "xlstEnrl": 28,
-                "xlstSeatsAvail": 7
+                "xlstEnrl": 27,
+                "xlstSeatsAvail": 8
             }
         ],
         "sectPtrmCode": "1",
@@ -326899,8 +326899,8 @@
         "sectInsmCode": "02",
         "sectSstsCode": "A",
         "sectMaxEnrl": 45,
-        "sectEnrl": 45,
-        "sectSeatsAvail": 0,
+        "sectEnrl": 44,
+        "sectSeatsAvail": 1,
         "sectWaitCount": 2,
         "sectWaitCapacity": 15,
         "sectPtrmCode": "1",
@@ -327613,8 +327613,8 @@
         "sectInsmCode": "72",
         "sectSstsCode": "A",
         "sectMaxEnrl": 68,
-        "sectEnrl": 33,
-        "sectSeatsAvail": 35,
+        "sectEnrl": 34,
+        "sectSeatsAvail": 34,
         "sectWaitCount": 0,
         "sectWaitCapacity": 15,
         "sectPtrmCode": "S8",
@@ -333827,8 +333827,8 @@
             {
                 "xlstGrp": "JF",
                 "xlstMaxEnrl": 35,
-                "xlstEnrl": 28,
-                "xlstSeatsAvail": 7
+                "xlstEnrl": 27,
+                "xlstSeatsAvail": 8
             }
         ],
         "sectPtrmCode": "1",
