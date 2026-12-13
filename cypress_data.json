@@ -244119,7 +244119,7 @@
         "sectMaxEnrl": 30,
         "sectEnrl": 13,
         "sectSeatsAvail": 17,
-        "sectWaitCount": 1,
+        "sectWaitCount": 0,
         "sectWaitCapacity": 10,
         "sectXlst": [
             {
@@ -244194,7 +244194,7 @@
         "my_custom_title": "Machine Shorthand Speed Building 5 (Non-Credit)",
         "my_custom_units": 0,
         "my_custom_description": "This course promotes further development of speed and  accuracy in taking dictation on the steno machine on new  material at 160 wpm for five minutes with 98 percent  accuracy. It meets the requirements of the Court Reporters  Board and NCRA. Open Entry/Open Exit. Pass/No Pass. ",
-        "my_custom_wait_count": 1,
+        "my_custom_wait_count": 0,
         "my_custom_wait_capacity": 10
     },
     {
@@ -244209,7 +244209,7 @@
         "sectMaxEnrl": 30,
         "sectEnrl": 10,
         "sectSeatsAvail": 20,
-        "sectWaitCount": 1,
+        "sectWaitCount": 0,
         "sectWaitCapacity": 10,
         "sectXlst": [
             {
@@ -244281,7 +244281,7 @@
         "my_custom_title": "Machine Shorthand Speed Building 6 (Non-Credit)",
         "my_custom_units": 0,
         "my_custom_description": "This course promotes further development of speed and  accuracy in taking dictation on the steno machine on new  material at 180 wpm for ten minutes with 97.5 percent  accuracy. It meets the requirements of the Court Reporters  Board and NCRA. Open Entry/Open Exit. Pass/No Pass. ",
-        "my_custom_wait_count": 1,
+        "my_custom_wait_count": 0,
         "my_custom_wait_capacity": 10
     },
     {
