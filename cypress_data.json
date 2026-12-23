@@ -210068,14 +210068,6 @@
         "sectSeatsAvail": 0,
         "sectWaitCount": 0,
         "sectWaitCapacity": 0,
-        "sectXlst": [
-            {
-                "xlstGrp": "KN",
-                "xlstMaxEnrl": 1,
-                "xlstEnrl": 1,
-                "xlstSeatsAvail": 0
-            }
-        ],
         "sectPtrmCode": "1",
         "sectAcctCode": "D",
         "sectCampCode": "1",
@@ -210085,19 +210077,6 @@
         "sectEnrlCutOffDate": "09/07/2026",
         "sectCensusEnrlDate": "09/08/2026",
         "sectLongText": "ON-CAMPUS CLASS: The above course meetings will be arranged with your instructor. To avoid being dropped, please confirm that your e-mail address in myGateway is accurate BEFORE enrolling in the class. Attendance roster is required. ATC190, 193,194, & 195 are cross listed.",
-        "sectMeetings": [
-            {
-                "startDate": "08/24/2026",
-                "endDate": "12/12/2026",
-                "mtypCode": "ARN",
-                "mtypDesc": "Arranged",
-                "schdCode": "90",
-                "schdDesc": "Field Experience",
-                "meetInstrKey": "F51B32E82F4427E8158B29A21E0E8C19",
-                "meetInstrName": "Valdez, Edilberto",
-                "meetInstrWebsite": "mailto:evaldez@cypresscollege.edu"
-            }
-        ],
         "sectAttr": [
             {
                 "attrCode": "N",
@@ -210112,9 +210091,7 @@
                 "attrDesc": "Aviation"
             }
         ],
-        "sectInstrKey": "F51B32E82F4427E8158B29A21E0E8C19",
-        "sectInstrName": "Valdez, Edilberto",
-        "sectInstrWebsite": "mailto:evaldez@cypresscollege.edu",
+        "sectInstrName": "STAFF",
         "my_custom_term": "2026-Fall",
         "my_custom_title": "Flight Training-Private Pilot",
         "my_custom_units": 2,
@@ -210132,19 +210109,11 @@
         "sectInsmCode": "90",
         "sectSstsCode": "A",
         "sectCredHrs": 2,
-        "sectMaxEnrl": 1,
+        "sectMaxEnrl": 0,
         "sectEnrl": 0,
-        "sectSeatsAvail": 1,
+        "sectSeatsAvail": 0,
         "sectWaitCount": 0,
         "sectWaitCapacity": 0,
-        "sectXlst": [
-            {
-                "xlstGrp": "KN",
-                "xlstMaxEnrl": 1,
-                "xlstEnrl": 1,
-                "xlstSeatsAvail": 0
-            }
-        ],
         "sectPtrmCode": "1",
         "sectAcctCode": "D",
         "sectCampCode": "1",
@@ -210154,19 +210123,6 @@
         "sectEnrlCutOffDate": "09/07/2026",
         "sectCensusEnrlDate": "09/08/2026",
         "sectLongText": "ON-CAMPUS CLASS: The above course meetings will be arranged with your instructor. To avoid being dropped, please confirm that your e-mail address in myGateway is accurate BEFORE enrolling in the class. Attendance roster is required. ATC190, 193,194, & 195 are cross listed.",
-        "sectMeetings": [
-            {
-                "startDate": "08/24/2026",
-                "endDate": "12/12/2026",
-                "mtypCode": "ARN",
-                "mtypDesc": "Arranged",
-                "schdCode": "90",
-                "schdDesc": "Field Experience",
-                "meetInstrKey": "F51B32E82F4427E8158B29A21E0E8C19",
-                "meetInstrName": "Valdez, Edilberto",
-                "meetInstrWebsite": "mailto:evaldez@cypresscollege.edu"
-            }
-        ],
         "sectAttr": [
             {
                 "attrCode": "N",
@@ -210177,9 +210133,7 @@
                 "attrDesc": "Aviation"
             }
         ],
-        "sectInstrKey": "F51B32E82F4427E8158B29A21E0E8C19",
-        "sectInstrName": "Valdez, Edilberto",
-        "sectInstrWebsite": "mailto:evaldez@cypresscollege.edu",
+        "sectInstrName": "STAFF",
         "my_custom_term": "2026-Fall",
         "my_custom_title": "Flight Training-Flight Instructor",
         "my_custom_units": 1,
@@ -210274,7 +210228,7 @@
             }
         ],
         "sectPtrmCode": "1",
-        "sectAcctCode": "D",
+        "sectAcctCode": "P",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "09/07/2026",
         "sectAcadCutOffDate": "09/07/2026",
@@ -214921,8 +214875,8 @@
         "sectInsmCode": "02",
         "sectSstsCode": "A",
         "sectMaxEnrl": 25,
-        "sectEnrl": 23,
-        "sectSeatsAvail": 2,
+        "sectEnrl": 22,
+        "sectSeatsAvail": 3,
         "sectWaitCount": 1,
         "sectWaitCapacity": 9,
         "sectPtrmCode": "1",
@@ -219127,8 +219081,8 @@
         "sectInsmCode": "HYA",
         "sectSstsCode": "A",
         "sectMaxEnrl": 25,
-        "sectEnrl": 11,
-        "sectSeatsAvail": 14,
+        "sectEnrl": 10,
+        "sectSeatsAvail": 15,
         "sectWaitCount": 7,
         "sectWaitCapacity": 20,
         "sectPtrmCode": "1",
@@ -224549,8 +224503,8 @@
         "sectInsmCode": "02",
         "sectSstsCode": "A",
         "sectMaxEnrl": 25,
-        "sectEnrl": 20,
-        "sectSeatsAvail": 5,
+        "sectEnrl": 19,
+        "sectSeatsAvail": 6,
         "sectWaitCount": 1,
         "sectWaitCapacity": 20,
         "sectPtrmCode": "1",
@@ -237587,7 +237541,7 @@
         "sectWaitCount": 0,
         "sectWaitCapacity": 5,
         "sectPtrmCode": "NF",
-        "sectAcctCode": "ID",
+        "sectAcctCode": "D",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "08/26/2026",
         "sectAcadCutOffDate": "08/30/2026",
@@ -237602,8 +237556,8 @@
                 "roomCode": "ONLINE",
                 "startDate": "08/24/2026",
                 "endDate": "09/20/2026",
-                "mtypCode": "ONL",
-                "mtypDesc": "Online Lecture",
+                "mtypCode": "CLAS",
+                "mtypDesc": "Class",
                 "schdCode": "02",
                 "schdDesc": "Lecture",
                 "meetInstrKey": "0E57098D0318A954D1443E2974A38FAC",
@@ -239461,7 +239415,7 @@
         "sectWaitCount": 0,
         "sectWaitCapacity": 5,
         "sectPtrmCode": "NF",
-        "sectAcctCode": "ID",
+        "sectAcctCode": "D",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "10/24/2026",
         "sectAcadCutOffDate": "10/28/2026",
@@ -239476,8 +239430,8 @@
                 "roomCode": "ONLINE",
                 "startDate": "10/19/2026",
                 "endDate": "12/12/2026",
-                "mtypCode": "ONL",
-                "mtypDesc": "Online Lecture",
+                "mtypCode": "CLAS",
+                "mtypDesc": "Class",
                 "schdCode": "02",
                 "schdDesc": "Lecture",
                 "meetInstrKey": "E347C51419FFB23CA3FD5050202F9C3D",
@@ -240273,7 +240227,7 @@
         "sectWaitCount": 0,
         "sectWaitCapacity": 0,
         "sectPtrmCode": "OE",
-        "sectAcctCode": "P",
+        "sectAcctCode": "IW",
         "sectCampCode": "1",
         "sectSaprCode": "SA",
         "sectRefundCutoffDate": "12/12/2026",
@@ -240285,8 +240239,8 @@
             {
                 "startDate": "08/24/2026",
                 "endDate": "12/12/2026",
-                "mtypCode": "ARN",
-                "mtypDesc": "Arranged",
+                "mtypCode": "ALT",
+                "mtypDesc": "All sections with Labs (IW/ID)",
                 "schdCode": "40",
                 "schdDesc": "Indep Study",
                 "meetInstrKey": "5389CD636073811A5B9674E436ED9E64",
@@ -243049,8 +243003,8 @@
                 "endDate": "12/12/2026",
                 "mtypCode": "ALT",
                 "mtypDesc": "All sections with Labs (IW/ID)",
-                "schdCode": "20",
-                "schdDesc": "Work Experience",
+                "schdCode": "20L",
+                "schdDesc": "Work Experience Lab",
                 "meetInstrKey": "C0356641F421B381E475776B602A5DA8",
                 "meetInstrName": "Freer, Carolee",
                 "meetInstrWebsite": "mailto:cfreer@cypresscollege.edu"
@@ -251365,7 +251319,7 @@
         "sectWaitCount": 1,
         "sectWaitCapacity": 9,
         "sectPtrmCode": "1",
-        "sectAcctCode": "W",
+        "sectAcctCode": "D",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "09/07/2026",
         "sectAcadCutOffDate": "09/07/2026",
@@ -252818,8 +252772,8 @@
         "sectInsmCode": "HYA",
         "sectSstsCode": "A",
         "sectMaxEnrl": 27,
-        "sectEnrl": 26,
-        "sectSeatsAvail": 1,
+        "sectEnrl": 25,
+        "sectSeatsAvail": 2,
         "sectWaitCount": 0,
         "sectWaitCapacity": 5,
         "sectPtrmCode": "1",
@@ -279780,7 +279734,7 @@
             }
         ],
         "sectPtrmCode": "1",
-        "sectAcctCode": "W",
+        "sectAcctCode": "D",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "09/07/2026",
         "sectAcadCutOffDate": "09/07/2026",
@@ -279881,7 +279835,7 @@
             }
         ],
         "sectPtrmCode": "1",
-        "sectAcctCode": "W",
+        "sectAcctCode": "D",
         "sectCampCode": "1",
         "sectRefundCutoffDate": "09/07/2026",
         "sectAcadCutOffDate": "09/07/2026",
